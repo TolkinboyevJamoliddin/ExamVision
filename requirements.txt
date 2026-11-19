@@ -1,0 +1,4 @@
+ultralytics>=8.3.0,<9
+opencv-python>=4.9,<5
+qrcode[pil]>=7.4,<9
+PyYAML>=6,<7

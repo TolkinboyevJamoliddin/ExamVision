@@ -1,0 +1,2 @@
+variant,weights,data,split,size,mAP50,mAP50_95,precision,recall,inference_ms_per_image
+transfer,runs/detect/runs/exam/phone-edge/weights/best.pt,dataset/citw-coco/data.yaml,test,416,0.47079004932165436,0.309163302488142,0.6103170390123493,0.4230769230769231,34.00835000017347
