@@ -2,7 +2,13 @@
 
 IUT Artificial Intelligence · SOC4040 · Fall 2026
 
-ExamVision uses one classroom camera to record QR attendance and flag visible events for an invigilator to review. The starter demo detects phones with pretrained YOLOv8n. The training pipeline also supports paper handoffs. The final classroom checkpoint and measured results must be produced by the team.
+ExamVision uses one classroom camera to check attendance and flag visible phones. A student shows a QR card, and the app records their first check-in. If a phone stays in view, the app saves an alert for a supervisor to review. The supervisor decides what happened.
+
+## What the project shows
+
+- **QR attendance.** Scan the same demo card twice to see how the app avoids a second check-in.
+- **Phone detection.** The starter demo uses YOLOv8n. The project also includes code to train and compare detectors for phones and paper handoffs.
+- **One recorded test.** On the phone dataset's test split, the extra phone detector reached 61% precision and 42% recall. In this test, about six in ten detections were correct, and the model found about four in ten labelled phones. Classroom performance still needs a separate test. [Recorded results](experiments.csv)
 
 ## Run the starter demo
 
